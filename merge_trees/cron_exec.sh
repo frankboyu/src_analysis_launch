@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VERSION="ver13_batch01"
+VERSION="test"
 
 date
 source /group/halld/Software/build_scripts/gluex_env_boot_jlab.sh
