@@ -5,7 +5,7 @@ TARGET=$2
 
 # source /group/halld/Software/build_scripts/gluex_env_boot_jlab.sh
 # gxenv /group/halld/www/halldweb/html/halld_versions/version_6.5.0.xml
-source /work/halld2/home/boyu/src_analysis_launch/launch/configs/custom_plugins/ver13/version_7.7.0.sh
+source /work/halld2/home/boyu/src_analysis_launch/launch/configs/custom_plugins/ver14/version_7.8.0.sh
 
 if   [ "${MODE}" == "get" ]
 then
